@@ -2,7 +2,7 @@ const title:string= "Мастер и Маргарита"
 const author:string= "Михаил Булгаков"
 const isAvailable:boolean=true;
 
-const getBookInfo=(title:string, author:string):string =>{
+function getBookInfo(title:string, author:string):string {
     return `${title} - ${author}`
 }
 const   getAvailabilityMessage=(isAvailable: boolean):string=>{
